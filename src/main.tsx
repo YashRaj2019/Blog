@@ -332,8 +332,7 @@ function App() {
         <EndingSection />
       </main>
       <footer>
-        FRONTIERS OF POWER · Independent editorial research · Author: [add your
-        name]
+        FRONTIERS OF POWER · Independent editorial research · Author: Yash Raj
       </footer>
     </>
   );
