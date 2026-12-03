@@ -5,6 +5,7 @@ import "./palette.css";
 import "./detail.css";
 import "./quad.css";
 import "./context.css";
+import "./context-enhance.css";
 
 const timeline = [
   [
@@ -431,7 +432,90 @@ function QuadSection() {
     </section>
   );
 }
-function StrategicContexts(){const cards=[['05','Trade & economic relations','Trade creates ballast through goods, services and investment, while tariffs, agriculture, market access and digital rules create friction.'],['06','Defence & security','The relationship has moved from limited contact to exercises, logistics, secure communications and geospatial cooperation.'],['07','Technology & innovation','Semiconductors, AI, quantum systems, space and defence start-ups now define the next layer of partnership.'],['08','Energy & climate','Civil nuclear history now sits beside solar manufacturing, clean energy, LNG, climate finance and energy security.'],['09','People & education','Students, universities, researchers, entrepreneurs and the diaspora make the relationship socially durable.'],['10','Strategic autonomy','India can cooperate with Washington while retaining relationships with Russia, BRICS, the Gulf and the Global South.'],['11','China & power transition','China’s rise is an important context, but India–US relations cannot be reduced to a single balancing exercise.'],['12','Global order','The relationship reflects a move from bipolarity and unipolarity toward a more contested, networked multipolar order.']];return <section className="strategic-contexts"><label>05–12 / THE WIDER CONTEXT</label><h2>Eight lenses for reading the partnership</h2><div className="context-cards">{cards.map(c=><article><span>{c[0]}</span><h3>{c[1]}</h3><p>{c[2]}</p><a href="https://www.mea.gov.in/" target="_blank">Reference pathway ↗</a></article>)}</div></section>}
+function StrategicContexts() {
+  const cards = [
+    [
+      "05",
+      "Trade & economic relations",
+      "Trade creates ballast through goods, services and investment, while tariffs, agriculture, market access and digital rules create friction.",
+      "Why it matters: commerce turns strategic intent into jobs, capital and supply-chain choices. The unresolved question is how to expand market access without making domestic politics invisible.",
+      "Watch: goods and services balances, investment flows, technology transfer and the terms of future trade negotiations.",
+    ],
+    [
+      "06",
+      "Defence & security",
+      "The relationship has moved from limited contact to exercises, logistics, secure communications and geospatial cooperation.",
+      "Why it matters: LEMOA, COMCASA and BECA create habits of interoperability while India remains outside a treaty alliance.",
+      "Watch: co-production, maintenance capacity, exercises, maritime awareness and the balance between access and autonomy.",
+    ],
+    [
+      "07",
+      "Technology & innovation",
+      "Semiconductors, AI, quantum systems, space and defence start-ups now define the next layer of partnership.",
+      "Why it matters: critical technology is becoming infrastructure for economic power, military capability and resilience.",
+      "Watch: whether announcements become laboratories, factories, talent networks and deployable systems.",
+    ],
+    [
+      "08",
+      "Energy & climate",
+      "Civil nuclear history now sits beside solar manufacturing, clean energy, LNG, climate finance and energy security.",
+      "Why it matters: India’s growth and the global transition require reliable, affordable energy as well as lower emissions.",
+      "Watch: finance, regulation, nuclear implementation, renewables, storage and vulnerability to maritime shocks.",
+    ],
+    [
+      "09",
+      "People & education",
+      "Students, universities, researchers, entrepreneurs and the diaspora make the relationship socially durable.",
+      "Why it matters: human networks create continuity beyond leaders and formal agreements.",
+      "Watch: student mobility, research collaboration, skilled migration, visas and the politics of the diaspora.",
+    ],
+    [
+      "10",
+      "Strategic autonomy",
+      "India can cooperate with Washington while retaining relationships with Russia, BRICS, the Gulf and the Global South.",
+      "Why it matters: autonomy is not isolation; it is the ability to choose partners issue by issue.",
+      "Watch: how India manages defence dependence, sanctions risk and diplomatic room during crises.",
+    ],
+    [
+      "11",
+      "China & power transition",
+      "China’s rise is an important context, but India–US relations cannot be reduced to a single balancing exercise.",
+      "Why it matters: border tensions, maritime competition and supply-chain dependence connect the bilateral relationship to a wider power transition.",
+      "Watch: whether cooperation produces public goods or becomes an exclusively military response to Beijing.",
+    ],
+    [
+      "12",
+      "Global order",
+      "The relationship reflects a move from bipolarity and unipolarity toward a more contested, networked multipolar order.",
+      "Why it matters: India and the US are negotiating not only a partnership but also the rules and institutions of the next system.",
+      "Watch: the G20, BRICS, the Global South, multilateral reform and the limits of power politics.",
+    ],
+  ];
+  return (
+    <section className="strategic-contexts">
+      <label>05–12 / THE WIDER CONTEXT</label>
+      <h2>Eight lenses for reading the partnership</h2>
+      <div className="context-cards">
+        {cards.map((c) => (
+          <article>
+            <span>{c[0]}</span>
+            <h3>{c[1]}</h3>
+            <p>{c[2]}</p>
+            <div className="context-detail">
+              <b>WHY IT MATTERS</b>
+              <p>{c[3]}</p>
+              <b>WHAT TO WATCH</b>
+              <p>{c[4]}</p>
+            </div>
+            <a href="https://www.mea.gov.in/" target="_blank">
+              Reference pathway ↗
+            </a>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}
 createRoot(document.getElementById("root")!).render(
   <>
     <App />
