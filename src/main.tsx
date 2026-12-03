@@ -7,6 +7,7 @@ import "./quad.css";
 import "./context.css";
 import "./context-enhance.css";
 import "./ending.css";
+import "./ending-fix.css";
 
 const timeline = [
   [

@@ -1,0 +1,1 @@
+.ending-visuals{gap:16px;align-items:stretch;align-content:center}.ending figure{display:grid;grid-template-rows:230px 1fr;min-height:300px}.ending figure:first-child{transform:none}.ending figcaption{display:flex;align-items:center}@media(max-width:800px){.ending figure{grid-template-rows:180px 1fr;min-height:0}.ending figure img{height:180px}}
