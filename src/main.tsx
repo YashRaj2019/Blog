@@ -16,7 +16,34 @@ const agreements = [
 ];
 const phases=[['1947–62','Independence & non-alignment','A new state chooses autonomy over bloc membership.'],['1962–91','Nuclear tension & distance','Security crises, Pakistan and non-proliferation widen the distance.'],['1991–2000','Liberalisation & reset','Economic reform creates commercial and diplomatic room.'],['2000–08','Strategic transformation','Nuclear diplomacy removes the old strategic ceiling.'],['2009–14','Institutionalising ties','Dialogues become institutions rather than exceptions.'],['2014–20','Defence cooperation','Access, exercises and information-sharing deepen.'],['2021–24','Indo-Pacific & technology','Technology and the Indo-Pacific redefine the agenda.'],['2025–26','Recalibration watchlist','Current developments require final primary-source verification.']];
 const pillars=[['Defence','LEMOA, COMCASA and BECA make cooperation more operational without turning India into a treaty ally. The opportunity is co-production; the tension is strategic autonomy.'],['Technology','iCET and INDUS-X connect government, universities, start-ups and industry around chips, AI, quantum systems and trusted infrastructure.'],['Society','Students, researchers, entrepreneurs and the diaspora create networks that outlast summits. Visas and mobility remain pressure points.'],['Energy & space','Clean energy, civil nuclear questions, Earth observation and lunar exploration give the partnership a long horizon.'],['Indo-Pacific','The Quad supports maritime awareness, resilient supply chains and standards without becoming a formal military alliance.'],['Trade','Services, manufacturing and investment create ballast while tariffs, agriculture, data rules and visas create friction.']];
-const events=[['1947','Diplomatic relations begin','Diplomacy'],['1959','Eisenhower visits India','Diplomacy'],['1962','The Sino-Indian War','Conflict'],['1974','Pokhran-I','Nuclear'],['1998','Pokhran-II and sanctions','Nuclear'],['2000','Clinton’s landmark visit','Summit'],['2005','Civil nuclear initiative','Agreement'],['2008','NSG waiver and 123 Agreement','Agreement'],['2016','LEMOA and Major Defense Partner','Defence'],['2018','COMCASA','Defence'],['2020','BECA','Defence'],['2021','Quad leaders meet','Indo-Pacific'],['2023','iCET, INDUS-X and State Visit','Technology']];
+const events=[
+ ['1947','Independence and recognition','Diplomacy','The United States recognises India on 15 August; the relationship begins amid decolonisation and competing postwar visions.'],
+ ['1949','Nehru visits Washington','Diplomacy','The visit exposes both the promise of democratic partnership and the limits created by different views of Asia and the Cold War.'],
+ ['1954','US–Pakistan defence arrangements','Security','Washington’s alliance with Pakistan becomes a lasting source of Indian distrust, even as India pursues non-alignment.'],
+ ['1959','Eisenhower visits India','Diplomacy','The first visit by a sitting US president signals South Asia’s Cold War importance.'],
+ ['1962','The Sino-Indian War','Conflict','US emergency assistance creates a short-lived convergence around Himalayan security.'],
+ ['1965','India–Pakistan war','Conflict','The conflict reinforces India’s concern that US regional policy is filtered through Pakistan and crisis management.'],
+ ['1971','Bangladesh crisis','Conflict','The war and India–Soviet treaty expose the depth of strategic distance between New Delhi and Washington.'],
+ ['1974','Pokhran-I','Nuclear','India’s first nuclear test triggers technology restrictions and helps drive the creation of the Nuclear Suppliers Group.'],
+ ['1978','Nuclear restrictions deepen','Nuclear','US non-proliferation law and India’s refusal to join the NPT create a structural ceiling on technology ties.'],
+ ['1982','Indira Gandhi visits Washington','Diplomacy','High-level contact continues despite disagreements over Afghanistan, Pakistan and nuclear policy.'],
+ ['1991','Economic liberalisation','Trade','India’s reforms open the economy to greater US investment, trade and commercial engagement.'],
+ ['1998','Pokhran-II and sanctions','Nuclear','The tests produce sanctions, but sustained diplomacy begins a difficult strategic reset.'],
+ ['1999','Kargil conflict','Conflict','US diplomacy helps reinforce the principle that the Line of Control should not be changed by force.'],
+ ['2000','Clinton’s landmark visit','Summit','The five-day visit marks the public beginning of a strategic transformation.'],
+ ['2001','Sanctions relief and strategic reset','Diplomacy','After the September 11 attacks, Washington and New Delhi broaden cooperation while rebuilding defence and counterterrorism ties.'],
+ ['2002','GSOMIA','Agreement','The General Security of Military Information Agreement creates a protected baseline for defence information-sharing.'],
+ ['2004','Next Steps in Strategic Partnership','Agreement','The NSSP creates a pathway for cooperation in civil space, high technology, civilian nuclear activity and strategic trade.'],
+ ['2005','New Defence Framework','Defence','A ten-year framework expands defence trade, exercises, technology transfer and possible co-production.'],
+ ['2005','Civil nuclear initiative','Agreement','The July 18 joint statement announces a major shift after decades of nuclear estrangement.'],
+ ['2006','Separation plan and legislative pathway','Nuclear','The civil–military separation plan and US legislative action move the nuclear initiative from announcement toward implementation.'],
+ ['2008','NSG waiver and 123 Agreement','Agreement','The waiver ends India’s exceptional isolation from global civil nuclear commerce.'],
+ ['2016','LEMOA and Major Defense Partner','Defence','Logistics cooperation deepens practical security ties without a treaty alliance.'],
+ ['2018','COMCASA','Defence','Secure communications enable greater interoperability.'],
+ ['2020','BECA','Defence','Geospatial cooperation expands maritime security.'],
+ ['2021','Quad leaders meet','Indo-Pacific','The Quad becomes a leaders-level format.'],
+ ['2023','iCET, INDUS-X and State Visit','Technology','Technology and innovation move centre stage.']
+];
 
 function App(){
  const [pillar,setPillar]=useState(0); const [filter,setFilter]=useState('All'); const [open,setOpen]=useState('');
