@@ -184,7 +184,7 @@ function App() {
           <a href="#agreements">Agreements</a>
           <a href="#wider-context">Wider context</a>
         </nav>
-        <a className="cta" href="#agreements">
+        <a className="cta" href="#agreements" onClick={(event) => { event.preventDefault(); document.getElementById("agreements")?.scrollIntoView({ behavior: "smooth", block: "start" }); }}>
           References ↗
         </a>
       </header>
