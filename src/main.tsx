@@ -6,6 +6,7 @@ import "./detail.css";
 import "./quad.css";
 import "./context.css";
 import "./context-enhance.css";
+import "./ending.css";
 
 const timeline = [
   [
@@ -328,6 +329,7 @@ function App() {
         </section>
         <QuadSection />
         <StrategicContexts />
+        <EndingSection />
       </main>
       <footer>
         FRONTIERS OF POWER · Independent editorial research · Author: [add your
@@ -433,6 +435,7 @@ function QuadSection() {
     </section>
   );
 }
+function EndingSection(){return <section className="ending"><div className="ending-copy"><label>CONCLUSION · THE UNFINISHED PARTNERSHIP</label><h2>From mistrust to influence—without becoming an alliance.</h2><p>India and the United States have travelled a long distance since 1947. The relationship has moved through non-alignment, nuclear disagreement, economic opening, defence cooperation and technology partnership.</p><p>Its future will not be decided by the disappearance of differences. It will be decided by whether both countries can make cooperation durable while allowing each other strategic choice.</p><div className="ending-rule"/><strong>India’s place in the emerging order will depend on its ability to be useful to many powers and dependent on none.</strong><div className="ending-actions"><a href="#top">Back to beginning ↑</a><a href="https://www.mea.gov.in/" target="_blank">Research sources ↗</a></div></div><div className="ending-visuals"><figure><img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1000&q=80" alt="Satellite view of a connected world"/><figcaption>Interdependence is strategic geography.</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1000&q=80" alt="Ocean horizon representing the Indo-Pacific"/><figcaption>The horizon remains open.</figcaption></figure></div></section>}
 function StrategicContexts() {
   const cards = [
     [
