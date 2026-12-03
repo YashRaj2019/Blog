@@ -181,6 +181,7 @@ function App() {
           <a href="#argument">Argument</a>
           <a href="#timeline">Timeline</a>
           <a href="#agreements">Agreements</a>
+          <a href="#wider-context">Wider context</a>
         </nav>
         <a className="cta" href="#agreements">
           References ↗
@@ -492,7 +493,7 @@ function StrategicContexts() {
     ],
   ];
   return (
-    <section className="strategic-contexts">
+    <section id="wider-context" className="strategic-contexts">
       <label>05–12 / THE WIDER CONTEXT</label>
       <h2>Eight lenses for reading the partnership</h2>
       <div className="context-cards">
