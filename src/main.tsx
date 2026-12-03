@@ -4,6 +4,7 @@ import "./styles.css";
 import "./palette.css";
 import "./detail.css";
 import "./quad.css";
+import "./context.css";
 
 const timeline = [
   [
@@ -215,7 +216,6 @@ function App() {
           </a>
         </section>
         <RelationshipContext />
-        <QuadSection />
         <section id="argument" className="thesis">
           <div className="no">01 / CENTRAL ARGUMENT</div>
           <div>
@@ -324,6 +324,8 @@ function App() {
             NATO member.
           </p>
         </section>
+        <QuadSection />
+        <StrategicContexts />
       </main>
       <footer>
         FRONTIERS OF POWER · Independent editorial research · Author: [add your
@@ -429,6 +431,7 @@ function QuadSection() {
     </section>
   );
 }
+function StrategicContexts(){const cards=[['05','Trade & economic relations','Trade creates ballast through goods, services and investment, while tariffs, agriculture, market access and digital rules create friction.'],['06','Defence & security','The relationship has moved from limited contact to exercises, logistics, secure communications and geospatial cooperation.'],['07','Technology & innovation','Semiconductors, AI, quantum systems, space and defence start-ups now define the next layer of partnership.'],['08','Energy & climate','Civil nuclear history now sits beside solar manufacturing, clean energy, LNG, climate finance and energy security.'],['09','People & education','Students, universities, researchers, entrepreneurs and the diaspora make the relationship socially durable.'],['10','Strategic autonomy','India can cooperate with Washington while retaining relationships with Russia, BRICS, the Gulf and the Global South.'],['11','China & power transition','China’s rise is an important context, but India–US relations cannot be reduced to a single balancing exercise.'],['12','Global order','The relationship reflects a move from bipolarity and unipolarity toward a more contested, networked multipolar order.']];return <section className="strategic-contexts"><label>05–12 / THE WIDER CONTEXT</label><h2>Eight lenses for reading the partnership</h2><div className="context-cards">{cards.map(c=><article><span>{c[0]}</span><h3>{c[1]}</h3><p>{c[2]}</p><a href="https://www.mea.gov.in/" target="_blank">Reference pathway ↗</a></article>)}</div></section>}
 createRoot(document.getElementById("root")!).render(
   <>
     <App />
